@@ -560,3 +560,14 @@ h1, h2, h3, h4, .brand, .btn, .card-title { font-weight: 800; }
   .btn-admin span { display: none; }
   .user-chip .badge-admin { display: none; }
 }
+
+/* iOS Safari: native date inputs ignore width:100%, centre their text and grow taller.
+   Reset them so they line up with the other fields. */
+input[type="date"].input {
+  -webkit-appearance: none; appearance: none;
+  display: block; min-width: 0; max-width: 100%; box-sizing: border-box;
+  text-align: left; min-height: 44px;
+}
+input[type="date"].input::-webkit-date-and-time-value { text-align: left; margin: 0; }
+input[type="date"].input::-webkit-datetime-edit { padding: 0; }
+.search-card .field, .search-card label { min-width: 0; }
