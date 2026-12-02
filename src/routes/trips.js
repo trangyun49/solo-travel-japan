@@ -232,7 +232,10 @@ router.get('/search', async (req, res) => {
     );
   }
 
-  const pick = ({ key, name, en, region, airports, airportNote, station }) => ({ key, name, en, region, airports, airportNote, station });
+  const pick = ({ key, name, en, region, airports, airportVia, station }) => {
+    const via = airportVia && byKey[airportVia];
+    return { key, name, en, region, airports, station, airportVia: via ? { key: via.key, name: via.name, en: via.en } : null };
+  };
   res.json({
     from: pick(a),
     to: pick(b),

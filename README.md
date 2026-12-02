@@ -26,7 +26,7 @@ npm start                 # http://localhost:3000
 npm test                  # chạy smoke test toàn bộ API (DB tạm trong bộ nhớ)
 ```
 
-Không cần cài database khi chạy local: dữ liệu được lưu vào `data/app.db` (SQLite) và tự tạo bảng + dữ liệu mẫu (140 địa điểm ở 30 thành phố, 8 bài blog) ở lần chạy đầu.
+Không cần cài database khi chạy local: dữ liệu được lưu vào `data/app.db` (SQLite) và tự tạo bảng + dữ liệu mẫu (212 địa điểm ở 49 điểm đến, phủ đủ 47 tỉnh, 8 bài blog) ở lần chạy đầu.
 Muốn dùng PostgreSQL local: đặt `DATABASE_URL=postgres://user:pass@localhost:5432/dbname` trong `.env`.
 
 ## Biến môi trường

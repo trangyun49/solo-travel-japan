@@ -16,7 +16,7 @@ Object.assign(placesI18n, morePlaces.i18n);
 Object.assign(placesDetail, morePlaces.detail);
 
 // Bump when seed content in src/data changes so deployed DBs get refreshed.
-const SEED_VERSION = '2026-11-28.5';
+const SEED_VERSION = '2026-12-02.1';
 
 const PK = db.isPg ? 'SERIAL PRIMARY KEY' : 'INTEGER PRIMARY KEY AUTOINCREMENT';
 

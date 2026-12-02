@@ -317,7 +317,7 @@
     meta_places: ['季節・月・エリア・カテゴリから、ひとり旅におすすめの観光スポット、グルメ、カフェ、温泉を探せます。', 'Tìm điểm tham quan, ẩm thực, cà phê, onsen hợp đi một mình theo mùa, tháng, khu vực.', 'Find solo-friendly sights, food, cafés and hot springs by season, month and area.'],
     meta_blog: ['日本のひとり旅に役立つコツ、グルメ、季節の観光情報、旅人の体験記。', 'Mẹo, ẩm thực, thông tin theo mùa và chia sẻ cho chuyến đi Nhật một mình.', 'Tips, food, seasonal guides and stories for solo travel in Japan.'],
     meta_search: ['日本国内の航空券・高速バス・鉄道を1名分の条件で検索・比較。', 'Tìm và so sánh vé máy bay, xe bus, tàu nội địa Nhật cho 1 người.', 'Search and compare domestic flights, buses and trains in Japan for one adult.'],
-    airport_note: ['{c}には空港がないため、大阪（伊丹・関西）の空港で検索します。', '{c} không có sân bay nên sẽ tìm vé qua sân bay Osaka (Itami, Kansai).', '{c} has no airport, so flights are searched from Osaka (Itami, Kansai).'],
+    airport_note: ['{c}の近くには空港がないため、{a}の空港で検索します。', 'Gần {c} không có sân bay nên sẽ tìm vé qua sân bay của {a}.', 'There is no airport near {c}, so flights are searched via {a}.'],
     post_lang: ['記事の言語', 'Ngôn ngữ bài viết', 'Post language'],
     original_in: ['この記事は{l}で書かれています。', 'Bài viết này được viết bằng {l}.', 'This post was written in {l}.'],
     translate_btn: ['Google 翻訳で{l}に翻訳', 'Dịch sang {l} bằng Google Dịch', 'Translate to {l} with Google Translate'],

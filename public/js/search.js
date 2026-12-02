@@ -37,8 +37,8 @@
     }
     let body = '';
     const notes = [d.from, d.to]
-      .filter((c) => c.airportNote)
-      .map((c) => `<p class="note">${esc(t('airport_note', { c: cn(c) }))}</p>`)
+      .filter((c) => c.airportVia)
+      .map((c) => `<p class="note">${esc(t('airport_note', { c: cn(c), a: cn(c.airportVia) }))}</p>`)
       .join('');
     if (f.available) {
       const rows = f.results.length

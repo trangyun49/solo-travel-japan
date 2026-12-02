@@ -4,7 +4,10 @@
  *   ja/en/vi: [name, summary, description, solo tips, access, budget]
  * Converted to the base place shape plus the i18n / detail maps used by the seed.
  */
-const list = [...require('./north'), ...require('./west'), ...require('./south')];
+const list = [
+  ...require('./north'), ...require('./west'), ...require('./south'),
+  ...require('./east2'), ...require('./central2'), ...require('./west2'),
+];
 
 const places = [];
 const i18n = {};

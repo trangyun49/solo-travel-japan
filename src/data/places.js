@@ -58,7 +58,7 @@ module.exports = [
 
   // ───────────── 東北 ─────────────
   {
-    slug: 'ginzan-onsen', city: 'sendai', name: '銀山温泉', name_en: 'Ginzan Onsen', region: 'tohoku', prefecture: '山形県', area: '尾花沢',
+    slug: 'ginzan-onsen', city: 'yamagata', name: '銀山温泉', name_en: 'Ginzan Onsen', region: 'tohoku', prefecture: '山形県', area: '尾花沢',
     category: 'onsen', months: [12, 1, 2], solo_score: 3, featured: true,
     summary: '大正ロマンの木造旅館が川沿いに並ぶ、雪とガス灯の温泉街。',
     description: '銀山川の両岸に多層の木造旅館が建ち並ぶ景観で知られる温泉地。冬の夕暮れ、ガス灯がともる雪景色は「一度は見たい」と言われる風景です。温泉街自体はコンパクトで、30分ほどで歩いて回れます。',
@@ -148,7 +148,7 @@ module.exports = [
     access: '新宿から小田急ロマンスカーで箱根湯本まで約1時間半', budget: '日帰り温泉 1,000〜2,500円', tags: ['温泉', '美術館', '周遊'],
   },
   {
-    slug: 'nikko', city: 'tokyo', name: '日光東照宮', name_en: 'Nikko Toshogu', region: 'kanto', prefecture: '栃木県', area: '日光',
+    slug: 'nikko', city: 'nikko', name: '日光東照宮', name_en: 'Nikko Toshogu', region: 'kanto', prefecture: '栃木県', area: '日光',
     category: 'sightseeing', months: [5, 6, 10, 11], solo_score: 4, featured: false,
     summary: '豪華絢爛な彫刻の世界遺産と、紅葉の名所・いろは坂。',
     description: '徳川家康を祀る東照宮は、「見ざる言わざる聞かざる」の三猿や陽明門など精緻な彫刻で知られる世界遺産。10月の奥日光・中禅寺湖周辺の紅葉や華厳ノ滝もあわせて訪れたい場所です。',
@@ -214,7 +214,7 @@ module.exports = [
     access: 'JR松本駅から徒歩約20分', budget: '観覧料 1,000円前後（公式サイトで要確認）', tags: ['城', '国宝', '城下町'],
   },
   {
-    slug: 'tateyama-snow-wall', city: 'kanazawa', name: '立山黒部アルペンルート「雪の大谷」', name_en: 'Tateyama Snow Wall', region: 'chubu', prefecture: '富山県', area: '立山',
+    slug: 'tateyama-snow-wall', city: 'toyama', name: '立山黒部アルペンルート「雪の大谷」', name_en: 'Tateyama Snow Wall', region: 'chubu', prefecture: '富山県', area: '立山',
     category: 'sightseeing', months: [4, 5, 6], solo_score: 3, featured: false,
     summary: '高さ10mを超えることもある雪の壁の間を歩く、春だけの絶景。',
     description: '標高約2,450mの室堂付近で、除雪によってできる巨大な雪の回廊を歩けるイベント。例年4月中旬のアルペンルート開通から6月頃まで楽しめます。山岳ルートを乗り物で横断する体験自体も魅力。',
@@ -330,7 +330,7 @@ module.exports = [
     access: '広島電鉄「八丁堀」から徒歩約5分', budget: '1,000〜2,000円', tags: ['お好み焼き', 'カウンター', '夜'],
   },
   {
-    slug: 'tottori-dunes', city: 'okayama', name: '鳥取砂丘', name_en: 'Tottori Sand Dunes', region: 'chugoku', prefecture: '鳥取県', area: '鳥取',
+    slug: 'tottori-dunes', city: 'tottori', name: '鳥取砂丘', name_en: 'Tottori Sand Dunes', region: 'chugoku', prefecture: '鳥取県', area: '鳥取',
     category: 'sightseeing', months: [4, 5, 9, 10, 11], solo_score: 3, featured: false,
     summary: '日本海に面した広大な砂丘。風紋と夕日が美しい。',
     description: '東西約16kmに広がる海岸砂丘。「馬の背」と呼ばれる砂の丘を登ると目の前に日本海が広がります。砂の彫刻を展示する砂の美術館も隣接。',
